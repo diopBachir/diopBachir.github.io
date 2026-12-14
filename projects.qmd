@@ -1,0 +1,72 @@
+---
+pagetitle: "Projects"
+description: "Hydrology research projects and interactive tools by S. Bassirou Diop."
+page-layout: full
+---
+
+# Projects
+
+::: {.entry}
+::: {.shot}
+![](assets/previa.webp){fig-alt="Cover of the PREV'IA project, funded by the French State under France 2030 and operated by ADEME"}
+:::
+::: {.body}
+## Climate projections and bias correction {#previa}
+
+[Postdoctoral researcher, IMT Mines Alès (CREER), Nov 2026 – Nov 2027]{.when}
+
+As part of the [ADEME-funded PREV'IA research project](https://librairie.ademe.fr/societe-et-politiques-publiques/9322-previa-gestion-des-ressources-en-eau-assistee-par-intelligence-artificielle.html) at IMT Mines Alès, my postdoctoral work focuses on extracting and processing [CMIP6 climate simulations](https://wcrp-cmip.org/cmip-phases/cmip6/), and on implementing statistical and machine learning–based bias correction and downscaling methods for Southern France (Montpellier and Perpignan).
+:::
+:::
+
+::: {.entry}
+::: {.shot}
+![](assets/design-floods.webp){fig-alt="Map of ungauged catchments beside a chart of flood quantiles by return period"}
+:::
+::: {.body}
+## Interactive tool for design floods in ungauged West African catchments {#design-floods}
+
+[Postdoctoral researcher, IRD, April – July 2026]{.when}
+
+Developed within the [Water Cycle and Climate Change (CECC) project](https://www.projet-cecc.org/?page_id=3731&lang=en) (IRD/AFD), this tool provides instant access to design flood estimates for 1,205 near-natural, ungauged catchments in West Africa, delineated from HydroSHEDS. Click a catchment outlet or basin area on the map to retrieve its estimated flood quantiles.
+
+The estimates build on the regional flood frequency framework of [Diop et al. (2026)](https://doi.org/10.1007/s00477-026-03258-3) and support hydraulic infrastructure design and flood risk assessment in data-scarce regions. Tool design and hosting are credited to [Climat-Suds](https://www.ird.fr/climatsuds-simuler-les-impacts-du-changement-climatique-dans-les-pays-du-sud).
+
+::: {.go}
+[Open the tool and documentation](http://18.201.222.130/fr/trajectoires-hydroclimatiques/informations-hydroclimatiques/dimensionnement-crues-afrique-ouest)
+:::
+:::
+:::
+
+::: {.entry}
+::: {.shot}
+![](assets/dashboard.webp){fig-alt="Dashboard showing 10-year flood quantiles on a map of West Africa"}
+:::
+::: {.body}
+## Interactive decision-support tool for flood management {#dashboard}
+
+A web application designed to bridge the gap between hydrological research and practical water management in West Africa. Built on an unprecedented database of 246 river basins, it lets researchers, engineers and decision-makers explore historical flood trends and fitted extreme value models (GEV and Gumbel), visualize Regional Envelope Curves for ungauged basins, and assess 21st-century flood projections under CMIP6 scenarios (SSP2-4.5 and SSP5-8.5).
+
+::: {.go}
+[Open the dashboard](https://sbdashboard.shinyapps.io/thesis-dashboard/)
+[Research and documentation](https://sbdiop.quarto.pub/ffa-westafrica-dashboard-about/)
+:::
+:::
+:::
+
+::: {.entry}
+::: {.shot}
+![](assets/map-west-africa.webp){fig-alt="Satellite map of the West African study area"}
+:::
+::: {.body}
+## PhD thesis: regional flood frequency analysis in West Africa in a climate change context {#phd}
+
+[Gaston Berger University, 2023 – 2025. Funded by IRD/AFD]{.when}
+
+My doctoral research was conducted within the [Water Cycle and Climate Change (CECC) project](https://www.projet-cecc.org/?page_id=3731&lang=en), implemented by the [French National Research Institute for Sustainable Development (IRD)](https://en.ird.fr/) and co-funded by the [French Development Agency (AFD)](https://www.afd.fr/fr). Using daily streamflow records and hydro-environmental data across 246 catchments, it addressed three questions:
+
+1. Local flood frequency estimation and non-stationary regime shifts ([Diop et al., 2025](https://doi.org/10.1111/jfr3.70001))
+2. Regionalization to ungauged basins using statistical and machine learning models ([Diop et al., 2026](https://doi.org/10.1007/s00477-026-03258-3))
+3. Future flood hazards using large-scale hydrological models ([Diop et al., 2025](https://doi.org/10.5194/nhess-25-3161-2025))
+:::
+:::

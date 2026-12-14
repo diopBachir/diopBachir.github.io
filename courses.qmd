@@ -1,0 +1,64 @@
+---
+pagetitle: "Courses"
+description: "Open, hands-on courses on extreme value analysis and hydro-climatic modelling."
+page-layout: full
+---
+
+# Courses
+
+::: {.lead-in}
+Open, hands-on tutorials for students and researchers.
+:::
+
+::: {.entry}
+::: {.shot}
+![](assets/extreme-values.webp){fig-alt="Probability distribution with its upper tail highlighted as extreme events"}
+:::
+::: {.body}
+## Introduction to Extreme Value Analysis
+
+[With Y. Tramblay, 2025]{.when}
+
+A practical tutorial introducing the statistical foundations and modelling of hydrological extremes and tail phenomena.
+
+::: {.go}
+[Open the course](https://sbdiop.quarto.pub/introduction-to-extreme-value-analysis/)
+:::
+:::
+:::
+
+::: {.entry}
+::: {.shot}
+![](assets/hydro-workflow.webp){fig-alt="Diagram of the water cycle, from precipitation to streamflow"}
+:::
+::: {.body}
+## Hydro-Climatic Modelling Workflow: A Practical Guide
+
+[With Y. Tramblay, 2026]{.when}
+
+A step-by-step guide through a complete hydro-climatic modelling chain for extreme flood analysis under climate change. It covers software setup, hydrometeorological database preparation, rainfall–runoff model calibration and validation, statistical bias correction of climate projections, and future flood simulation.
+
+::: {.go}
+[Open the course](https://sbdiop.quarto.pub/hydro-climatic-modelling-workflow-a-practical-guide/)
+:::
+:::
+:::
+
+::: {.entry}
+::: {.shot}
+![](assets/oa2c.webp){fig-alt="Empirical and modelled density curves beside a return level plot"}
+:::
+::: {.body}
+## Extreme Value Analysis: Practical Guide
+
+[Master OA2C, UFR SAT, Gaston Berger University, Saint-Louis, Senegal]{.when}
+
+Designed for students in the Master's in Ocean, Atmosphere, Climate, and Water Chemistry. Using real streamflow series in [R](https://www.r-project.org/) and [Quarto](https://quarto.org/), it investigates how the choice of extreme value distribution and parameter estimation method carries through to the final design flood quantile.
+
+Students clean time series, evaluate models with goodness-of-fit tests and diagnostic plots, publish reproducible reports, and learn to justify model selection for water engineering decisions.
+
+::: {.go}
+[Open the course](https://sbdiop.quarto.pub/tp-ffa-oa2c-sat-ugb/)
+:::
+:::
+:::

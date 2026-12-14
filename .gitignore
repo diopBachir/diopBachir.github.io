@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+*.docx
+**/*.quarto_ipynb
+# kept on this computer only
+/images/
+/_blog/

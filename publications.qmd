@@ -1,0 +1,17 @@
+---
+pagetitle: "Publications"
+description: "Journal articles, preprints and conference papers by S. Bassirou Diop."
+page-layout: full
+---
+
+# Publications
+
+::: {.lead-in}
+Citation metrics are on [Google Scholar](https://scholar.google.com/citations?user=NmzPtpwAAAAJ) and [ORCID](https://orcid.org/0009-0002-8743-3660).
+:::
+
+::: {.pubs}
+
+{{< include _publications.md >}}
+
+:::

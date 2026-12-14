@@ -1,0 +1,19 @@
+---
+pagetitle: "CV"
+description: "Curriculum vitae of S. Bassirou Diop, hydrologist."
+page-layout: full
+---
+
+# Curriculum vitae
+
+::: {.lead-in}
+I develop and apply statistical, geostatistical and machine learning methods for streamflow regionalization, flood frequency analysis, and the assessment of climate change impacts on water resources.
+:::
+
+::: {.btn-cv}
+[Download the CV (PDF)](cv-diop.pdf)
+:::
+
+{{< include _cv-positions.md >}}
+
+{{< include _cv-activities.md >}}
