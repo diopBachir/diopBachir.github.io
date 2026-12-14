@@ -167,3 +167,5 @@ a[href*="linkedin.com"] { --logo: url("data:image/svg+xml,%3Csvg role=%22img%22 
 .profiles a[href*="cv.html"]::before { content: ""; width: 1.15em; height: 1.15em; flex: none; background: currentColor; -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
 .profiles a[href^="mailto:"], .nav-footer-right a[href^="mailto:"] { --logo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M1 4h22v1.6l-11 7-11-7zM1 8v12h22V8l-11 7z'/%3E%3C/svg%3E"); }
 .profiles a[href^="mailto:"]::before, .nav-footer-right a[href^="mailto:"]::before { content: ""; width: 1.15em; height: 1.15em; flex: none; background: currentColor; -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
+.portrait .name { font-size: 1.15rem; font-weight: 650; color: $ocean; }
+.portrait p + p + p { margin-top: .4rem; }
